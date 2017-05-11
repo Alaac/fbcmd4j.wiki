@@ -1,5 +1,6 @@
 IMPORTANTE: LA APLICACION NECESITA UN ACCESS TOKEN **VIGENTE** PARA FUNCIONAR.
 **Los access tokens pierden su vigencia con el tiempo así que asegurese de introducir uno nuevo.**
+![Diagrama de flujo](https://ibb.co/iqyV35)
 
 Acerca de: brevemente se explica la aplicación.
 La aplicación es un cliente de facebook que permite al usuario realizar acciones como mostrar el newsfeed del usuario,
